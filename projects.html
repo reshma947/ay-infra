@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Showcase</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Swiper.js -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+  <style>
+
+    .box-shadow{
+box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    }
+      body {
+    /* background-color: #002f6c; */
+    color: white;
+    /* padding: 30px; */
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  .project-buttons {
+    margin-bottom: 25px;
+  }
+
+  .swiper {
+    padding-bottom: 40px;
+  }
+
+  .swiper-wrapper {
+    align-items: stretch !important; /* Equal height slides */
+  }
+
+  .swiper-slide {
+    height: auto;
+    display: flex;
+  }
+
+  .project-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    background-image: linear-gradient(to bottom right, rgba(255, 0, 0, 0.75), rgba(139, 0, 0, 0.75));
+    color: white;
+    padding: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+  }
+
+  .project-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .project-image {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+  }
+
+  .project-content {
+    padding: 15px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .btn-light {
+    background-color: #ffca28;
+    color: black;
+    font-weight: 500;
+  }
+
+  .btn-light:hover {
+    background-color: #ffc107;
+  }
+  </style>
+</head>
+<body>
+  <div class="container-fluid my-5 bg-body-tertiary py-5 .box-shadow">
+    <!-- Top Buttons -->
+    <div class="row project-buttons">
+      <div class="col text-end">
+        <button class="btn bg-black text-white me-2" onclick="filterProjects('completed')">Completed Projects</button>
+        <button class="btn btn-danger me-2" onclick="filterProjects('ongoing')">Ongoing Projects</button>
+        <button class="btn bg-black text-white" onclick="filterProjects('upcoming')">Upcoming Projects</button>
+      </div>
+    </div>
+
+    <!-- Main Section -->
+    <div class="row">
+      <!-- Navigation Buttons -->
+      <div class="col-lg-3 d-flex flex-column  align-items-center justify-content-center mb-4">
+        <button class="btn bg-black text-white mb-2" id="prevBtn">← Prev</button>
+        <button class="btn btn-danger" id="nextBtn">Next →</button>
+      </div>
+
+      <!-- Projects Display -->
+      <div class="col-lg-9">
+        <!-- Completed Section -->
+        <div class="project-section" id="completed">
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-1.jpg" class="project-image" alt="Completed 1">
+                  <div class="project-content">
+                    <h5>Completed Project 1</h5>
+                    <p>Designed and delivered in 6 months. Urban residential complex.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-2.jpg" class="project-image" alt="Completed 2">
+                  <div class="project-content">
+                    <h5>Completed Project 2</h5>
+                    <p>High-end commercial tower in metro city with smart interiors.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-3.jpg" class="project-image" alt="Completed 3">
+                  <div class="project-content">
+                    <h5>Completed Project 3</h5>
+                    <p>Modern villa project in Bangalore with solar roofing.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ongoing Section -->
+        <div class="project-section d-none" id="ongoing">
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-4.jpg" class="project-image" alt="Ongoing 1">
+                  <div class="project-content">
+                    <h5>Ongoing Project 1</h5>
+                    <p>Phase 2 nearing completion with premium materials.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-5.jpg" class="project-image" alt="Ongoing 2">
+                  <div class="project-content">
+                    <h5>Ongoing Project 2</h5>
+                    <p>Office space innovation hub under development.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-6.jpg" class="project-image" alt="Ongoing 3">
+                  <div class="project-content">
+                    <h5>Ongoing Project 3</h5>
+                    <p>Smart building integration with IoT features.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Upcoming Section -->
+        <div class="project-section d-none" id="upcoming">
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-7.jpg" class="project-image" alt="Upcoming 1">
+                  <div class="project-content">
+                    <h5>Upcoming Project 1</h5>
+                    <p>Green housing community starting in Jan 2026.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-8.jpg" class="project-image" alt="Upcoming 2">
+                  <div class="project-content">
+                    <h5>Upcoming Project 2</h5>
+                    <p>New campus for IT hub in Hyderabad planned.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-9.jpg" class="project-image" alt="Upcoming 3">
+                  <div class="project-content">
+                    <h5>Upcoming Project 3</h5>
+                    <p>Retail and business plaza with rooftop gardens.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> <!-- col-lg-9 -->
+    </div> <!-- row -->
+  </div> <!-- container -->
+
+  <script>
+    let swipers = [];
+
+    function initSwipers() {
+      document.querySelectorAll('.mySwiper').forEach((el, index) => {
+        swipers[index] = new Swiper(el, {
+          slidesPerView: 2,
+          spaceBetween: 20,
+          navigation: false,
+          speed: 600,
+          breakpoints: {
+            0: { slidesPerView: 1 },
+            768: { slidesPerView: 2 }
+          }
+        });
+      });
+    }
+
+    function filterProjects(type) {
+      document.querySelectorAll('.project-section').forEach(section => {
+        section.classList.add('d-none');
+      });
+      document.getElementById(type).classList.remove('d-none');
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+      initSwipers();
+
+      document.getElementById('prevBtn').addEventListener('click', () => {
+        const swiper = document.querySelector('.project-section:not(.d-none) .mySwiper').swiper;
+        swiper.slidePrev();
+      });
+
+      document.getElementById('nextBtn').addEventListener('click', () => {
+        const swiper = document.querySelector('.project-section:not(.d-none) .mySwiper').swiper;
+        swiper.slideNext();
+      });
+
+      // Show Completed by default
+      filterProjects('completed');
+    });
+  </script>
+</body>
+</html>

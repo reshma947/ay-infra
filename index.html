@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ay Infra</title>
+  <link rel="stylesheet" href="./css/index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="container-fluid p-0 m-0">
+    <nav class="navbar sticky-top navbar-expand-lg">
+      <div class="container-fluid">
+        <a class="navbar-brand ps-lg-5 py-3" href="./index.html">AY INFRA
+          <!-- <img src="./images/elevate-logo.png" width="160px" class="img-fluid" alt="Logo"> -->
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse d-lg-flex justify-content-lg-around" id="navbarSupportedContent">
+          <div class="bg-info"></div>
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" aria-current="page" href="./index.html">Home </a>
+            </li>
+            <li class="nav-item ps-lg-4">
+              <a class="nav-link fw-semibold" href="./about-us.html">About Us</a>
+            </li>
+
+            <li class="nav-item dropdown ps-lg-4">
+              <a class="nav-link dropdown-toggle fw-semibold" href="#" id="servicesDropdown" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false">
+                Services
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                <!-- <li><a class="dropdown-item" id="servicesDropdown-menu"
+                                        href="./data-management.html">Data Management Service</a></li>
+                                <li><a class="dropdown-item" id="servicesDropdown-menu"
+                                        href="./sap-implementation-services.html">SAP Implementation Service</a></li>
+                                <li><a class="dropdown-item" id="servicesDropdown-menu"
+                                        href="./application-security-services.html">Application Security Service</a>
+                                </li>
+                                <li><a class="dropdown-item" id="servicesDropdown-menu"
+                                        href="./iam-and-security-services.html">IAM and Security Service</a></li>
+                                <li><a class="dropdown-item" id="servicesDropdown-menu" href="./grc-solutions.html">GRC
+                                        Solution by Elevate IT</a></li>
+                                <li><a class="dropdown-item" id="servicesDropdown-menu"
+                                        href="./sap-core-solutions.html">SAP Functional and Technical Consulting</a>
+                                </li> -->
+              </ul>
+            </li>
+            <li class="nav-item ps-lg-4">
+              <a class="nav-link fw-semibold" href="#">Cost - Estimator</a>
+            </li>
+            <li class="nav-item ps-lg-4">
+              <a class="nav-link fw-semibold" href="./contact.php">Contact
+                Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+
+  <div class="container-fluid position-relative p-0">
+    <!-- ✅ Background Image -->
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-img z-n1"></div>
+
+    <!-- ✅ Main Content -->
+    <div class="min-vh-100 d-flex align-items-center">
+      <div class="container-fluid">
+        <div class="row g-0">
+          <!-- ✅ Left Column -->
+          <div class="col-lg-6 d-flex flex-column justify-content-center text-center text-lg-start px-4 py-5">
+            <h1 class="fw-bold text-black">
+              WE <span class="text-red-color">CONSTRUCT</span><br>
+              YOUR <br><span class="text-red-color">DREAM</span> PROJECTS
+            </h1>
+            <h6 class="fw-semibold text-black pt-3">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem tenetur, temporibus ad doloribus minima
+              tempora ex aliquam!
+            </h6>
+            <div>
+              <button class="book-btn fw-semibold px-4 py-2 mt-4">
+                Book Appointment
+              </button>
+            </div>
+          </div>
+
+          <!-- ✅ Right Column Image (touches bottom & right) -->
+          <div class="col-lg-6 position-relative d-none d-lg-block">
+            <img src="./images/banner-img-3.png" alt="Hero Image"
+              class="position-absolute bottom-0 end-0 w-100 h-100 object-fit-cover" />
+          </div>
+
+          <!-- ✅ Image for mobile view (stacked) -->
+          <div class="col-12 d-block d-lg-none px-3 mt-4">
+            <img src="./images/banner-img-3.png" alt="Hero Image" class="img-fluid w-100 rounded" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="mb-5">
+        <h2 class="fw-bold section-title">OUR <span>SERVICES</span></h2>
+        <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Service 1 -->
+        <div class="col-lg-3 col-md-6 ">
+          <div class="service-card text-center d-flex flex-column">
+            <div class="card-body">
+              <div class="service-icon">
+                <i class="fa-regular fa-building"></i>
+              </div>
+              <h5 class="fw-semibold">Residential <br>Construction</h5>
+              <p class="px-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do</p>
+            </div>
+            <a href="#" class="read-more-btn">Read more →</a>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="service-card text-center d-flex flex-column">
+            <div class="card-body">
+              <div class="service-icon">
+                <i class="fa-solid fa-house"></i>
+              </div>
+              <h5 class="fw-semibold">Commercial <br>Construction</h5>
+              <p class="px-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do</p>
+            </div>
+            <a href="#" class="read-more-btn">Read more →</a>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card text-center d-flex flex-column">
+            <div class="card-body">
+              <div class="service-icon">
+                <i class="fa-solid fa-hammer"></i>
+              </div>
+              <h5 class="fw-semibold">Renovation <br>Remodeling</h5>
+              <p class="px-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do</p>
+            </div>
+            <a href="#" class="read-more-btn">Read more →</a>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="service-card text-center d-flex flex-column">
+            <div class="card-body">
+              <div class="service-icon">
+                <i class="fa-solid fa-couch"></i>
+              </div>
+              <h5 class="fw-semibold">Interiors <br>Designs</h5>
+              <p class="px-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do</p>
+            </div>
+            <a href="#" class="read-more-btn">Read more →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="position-relative overflow-hidden py-5 mt-3">
+    <!-- 🔵 Top-Left Image -->
+    <img src="./images/a-img.png" alt="Top Left" class="position-absolute top-0 start-0 img-fluid d-none d-lg-block"
+      style="max-width: 350px; height: auto; z-index: 0;" />
+
+    <!-- 🔴 Bottom-Right Image -->
+    <img src="./images/y-img.png" alt="Bottom Right"
+      class="position-absolute bottom-0 end-0 img-fluid d-none d-lg-block"
+      style="max-width: 350px; height: auto; z-index: 0;" />
+
+    <!-- 🟡 Main Content -->
+    <div class="container position-relative z-1">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-8">
+          <h2 class="fw-bold mb-4">Headline of the section <span class="text-red-color">AY-images Section</span></h2>
+          <p class="mb-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, eius.
+            Facilis explicabo minus magni provident reiciendis ipsum illo deleniti esse!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, eius.
+            Facilis explicabo minus magni provident reiciendis ipsum illo deleniti esse!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, eius.
+            Facilis explicabo minus magni provident reiciendis ipsum illo deleniti esse!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, eius.
+            Facilis explicabo minus magni provident reiciendis ipsum illo deleniti esse!
+               Facilis explicabo minus magni provident reiciendis ipsum illo deleniti esse!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, eius.
+            Facilis explicabo minus magni provident reiciendis ipsum illo deleniti esse!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, eius.
+            Facilis explicabo minus magni provident reiciendis ipsum illo deleniti esse!
+             Facilis explicabo minus magni provident reiciendis ipsum illo deleniti esse!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, eius.
+      
+      
+          </p>
+          <button class="book-btn px-4 py-2 fw-semibold">Explore More</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="my-5">
+    <div class="container-fluid px-0">
+      <div class="stats-wrapper">
+        <!-- Left Column -->
+        <div class="stats-left">
+          <div class="stat-item">
+            <div class="stat-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+            <div class="stat-value">109</div>
+            <div class="stat-label">Expert Worker</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon"><i class="fa-solid fa-building-user"></i></div>
+            <div class="stat-value">485</div>
+            <div class="stat-label">Happy Client</div>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="stats-right">
+          <div class="stat-item">
+            <div class="stat-icon"><i class="fa-solid fa-building-columns"></i></div>
+            <div class="stat-value">789</div>
+            <div class="stat-label">Complete Project</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon"><i class="fa-solid fa-building-shield"></i></div>
+            <div class="stat-value">890</div>
+            <div class="stat-label">Running Project</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <section class="my-5 pt-5">
+    <div class="container">
+
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h2 class="fw-bold pb-3">WHO <span class="text-red-color">We
+              Are</span></h2>
+          <p class="fs-6">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vero, aperiam, voluptatem ratione placeat optio
+            omnis voluptates culpa beatae ipsum excepturi dolore fugiat neque sed dicta ex, officia quam possimus
+            laborum!
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vero, aperiam, voluptatem ratione placeat optio
+            omnis voluptates culpa beatae ipsum excepturi dolore fugiat neque sed dicta ex, officia quam possimus
+            laborum!
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vero, aperiam, voluptatem ratione placeat optio
+            omnis voluptates culpa beatae ipsum excepturi dolore fugiat neque sed dicta ex, officia quam possimus
+            laborum!
+
+          </p>
+        </div>
+        <div class="col-lg-4">
+          <div class="video-wrapper video-gradient">
+            <video autoplay muted loop playsinline>
+              <source src="./videos/New Video .mp4" type="video/mp4">
+              Your browser does not support HTML5 video.
+            </video>
+            <div class="left-gradient"></div>
+            <div class="right-gradient"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="py-5">
+    <section class="pricing-header">
+      <div class="bg-text-outline">FLEXIBLE</div>
+      <h2 class="main-title">PRICING PLAN</h2>
+    </section>
+    <div class="container py-4">
+      <div class="row justify-content-center g-4">
+
+        <!-- Basic Plan -->
+        <div class="col-md-6 col-lg-4">
+          <div class="pricing-card">
+            <div class="plan-title basic-color">Basic</div>
+            <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+            <div class="plan-price basic-color">
+              <span></span>999<span class="price-decimal">.99</span>
+            </div>
+            <p class="text-muted">per month</p>
+            <ul class="feature-list basic-dot list-unstyled">
+              <li><span></span> Lorem ipsum dolor sit amet</li>
+              <li><span></span> Consectetur adipiscing elit</li>
+            </ul>
+            <button class="btn-purchase">Purchase</button>
+          </div>
+        </div>
+
+        <!-- Professional Plan -->
+        <div class="col-md-6 col-lg-4">
+          <div class="pricing-card bg-red">
+            <div class="plan-title pro-color">Profesional</div>
+            <p class="text-white">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+            <div class="plan-price pro-color">
+              <span></span>1049<span class="price-decimal">.99</span>
+            </div>
+            <p class="text-white">per month</p>
+            <ul class="feature-list pro-dot list-unstyled">
+              <li><span></span> Lorem ipsum dolor sit amet</li>
+              <li><span></span> Consectetur adipiscing elit</li>
+            </ul>
+            <button class="btn-purchase bg-white text-color">Purchase</button>
+          </div>
+        </div>
+
+        <!-- Premium Plan -->
+        <div class="col-md-6 col-lg-4">
+          <div class="pricing-card">
+            <div class="plan-title premium-color">Premium</div>
+            <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+            <div class="plan-price premium-color">
+              <span></span>1499<span class="price-decimal">.99</span>
+            </div>
+            <p class="text-muted">per month</p>
+            <ul class="feature-list premium-dot list-unstyled">
+              <li><span></span> Lorem ipsum dolor sit amet</li>
+              <li><span></span> Consectetur adipiscing elit</li>
+            </ul>
+            <button class="btn-purchase">Purchase</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <section class="pricing-header mt-5">
+    <div class="bg-text-outline">OPERATE</div>
+    <h2 class="main-title">How It Works</h2>
+  </section>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-3 pt-5">
+        <p>At our firm, we follow a streamlined, end-to-end process to bring your vision to life. It begins with a
+          thorough consultation where we understand your goals, budget, and site specifications. Our team then develops
+          detailed architectural and structural plans, ensuring compliance with all regulations and securing necessary
+          approvals. </p>
+
+
+      </div>
+
+
+      <div class="col-lg-9 bg-warning p-0 m-0">
+        <img src="./images/image (10).jpg" height="100%" width="100%">
+      </div>
+    </div>
+
+
+  </div>
+
+
+<section class="mt-5">
+    <div class="container-fluid">
+    <div class="row equal-height-row">
+      <!-- Left Column -->
+      <div class="col-lg-6 ps-5 left-section">
+        <div class="content">
+          <h6 class="fw-bold mb-3">Sustainability</h6>
+          <h2 class="fw-bold mb-4">Committed To Keep<br> People Healthy & Safe</h2>
+          <p class="mb-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p class="mb-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p class="mb-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p class="mb-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p class="mb-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <button class="btn get-btn">GET IN TOUCH</button>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-lg-6 ps-5 right-section">
+        <div class="content">
+          <h4 class="fw-bold mb-4">We Follow Best Practices</h4>
+          <p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque in ipsum id orci porta dapibus.</p>
+          <ul class="list-unstyled icon-list">
+            <li><i class="bi bi-recycle text-white"></i> Sustainability</li>
+            <li><i class="bi bi-clock-history text-white"></i> Project On Time</li>
+            <li><i class="bi bi-display text-white"></i> Modern Technology</li>
+            <li><i class="bi bi-vector-pen text-white"></i> Latest Designs</li>
+            <li><i class="bi bi-star text-white"></i> Innovation</li>
+            <li><i class="bi bi-graph-up text-white"></i> Efficiency</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  <section class="py-5">
+      <div class="container-fluid bg-body-tertiary py-5 .box-shadow">
+    <!-- Top Buttons -->
+    <div class="row project-buttons m-0 pb-5">
+        <div class="col-lg-6 pricing-project-header">
+    <div class="bg-project-text-outline">PROJECTS</div>
+    <h2 class="main-project-title">PROJECTS</h2>
+        </div>
+
+      <div class="col-lg-6 d-flex justify-content-between align-items-center">
+        <button class="btn bg-black text-white me-2" onclick="filterProjects('completed')">Completed Projects</button>
+        <button class="btn btn-danger me-2" onclick="filterProjects('ongoing')">Ongoing Projects</button>
+        <button class="btn bg-black text-white" onclick="filterProjects('upcoming')">Upcoming Projects</button>
+      </div>
+    </div>
+
+    <!-- Main Section -->
+    <div class="row">
+      <!-- Navigation Buttons -->
+      <div class="col-lg-3 d-flex flex-column  align-items-center justify-content-center mb-4">
+                <button class="btn btn-danger mb-2" id="nextBtn">Next →</button>
+        <button class="btn bg-black text-white" id="prevBtn">← Prev</button>
+
+      </div>
+
+      <!-- Projects Display -->
+      <div class="col-lg-9">
+        <!-- Completed Section -->
+        <div class="project-section" id="completed">
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-1.jpg" class="project-image" alt="Completed 1">
+                  <div class="project-content">
+                    <h5>Completed Project 1</h5>
+                    <p>Designed and delivered in 6 months. Urban residential complex.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-2.jpg" class="project-image" alt="Completed 2">
+                  <div class="project-content">
+                    <h5>Completed Project 2</h5>
+                    <p>High-end commercial tower in metro city with smart interiors.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-3.jpg" class="project-image" alt="Completed 3">
+                  <div class="project-content">
+                    <h5>Completed Project 3</h5>
+                    <p>Modern villa project in Bangalore with solar roofing.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-2.jpg" class="project-image" alt="Completed 2">
+                  <div class="project-content">
+                    <h5>Completed Project 2</h5>
+                    <p>High-end commercial tower in metro city with smart interiors.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Ongoing Section -->
+        <div class="project-section d-none" id="ongoing">
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-4.jpg" class="project-image" alt="Ongoing 1">
+                  <div class="project-content">
+                    <h5>Ongoing Project 1</h5>
+                    <p>Phase 2 nearing completion with premium materials.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-5.jpg" class="project-image" alt="Ongoing 2">
+                  <div class="project-content">
+                    <h5>Ongoing Project 2</h5>
+                    <p>Office space innovation hub under development.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-6.jpg" class="project-image" alt="Ongoing 3">
+                  <div class="project-content">
+                    <h5>Ongoing Project 3</h5>
+                    <p>Smart building integration with IoT features.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-5.jpg" class="project-image" alt="Ongoing 2">
+                  <div class="project-content">
+                    <h5>Ongoing Project 2</h5>
+                    <p>Office space innovation hub under development.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Upcoming Section -->
+        <div class="project-section d-none" id="upcoming">
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-7.jpg" class="project-image" alt="Upcoming 1">
+                  <div class="project-content">
+                    <h5>Upcoming Project 1</h5>
+                    <p>Green housing community starting in Jan 2026.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-8.jpg" class="project-image" alt="Upcoming 2">
+                  <div class="project-content">
+                    <h5>Upcoming Project 2</h5>
+                    <p>New campus for IT hub in Hyderabad planned.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-9.jpg" class="project-image" alt="Upcoming 3">
+                  <div class="project-content">
+                    <h5>Upcoming Project 3</h5>
+                    <p>Retail and business plaza with rooftop gardens.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="project-card">
+                  <img src="./images/building-img-8.jpg" class="project-image" alt="Upcoming 2">
+                  <div class="project-content">
+                    <h5>Upcoming Project 2</h5>
+                    <p>New campus for IT hub in Hyderabad planned.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- col-lg-9 -->
+    </div> <!-- row -->
+  </div> <!-- container -->
+
+  </section>
+
+
+
+  <script>
+    let swipers = [];
+
+    function initSwipers() {
+      document.querySelectorAll('.mySwiper').forEach((el, index) => {
+        swipers[index] = new Swiper(el, {
+          slidesPerView: 2,
+          spaceBetween: 20,
+          navigation: false,
+          speed: 600,
+          breakpoints: {
+            0: { slidesPerView: 1 },
+            768: { slidesPerView: 2 }
+          }
+        });
+      });
+    }
+
+    function filterProjects(type) {
+      document.querySelectorAll('.project-section').forEach(section => {
+        section.classList.add('d-none');
+      });
+      document.getElementById(type).classList.remove('d-none');
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+      initSwipers();
+
+      document.getElementById('prevBtn').addEventListener('click', () => {
+        const swiper = document.querySelector('.project-section:not(.d-none) .mySwiper').swiper;
+        swiper.slidePrev();
+      });
+
+      document.getElementById('nextBtn').addEventListener('click', () => {
+        const swiper = document.querySelector('.project-section:not(.d-none) .mySwiper').swiper;
+        swiper.slideNext();
+      });
+
+      // Show Completed by default
+      filterProjects('completed');
+    });
+  </script>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
