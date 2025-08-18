@@ -1,15 +1,18 @@
-
 .text-red-color {
   color: red;
 }
 
 .bg-red-color {
-  color: red;
+  background-color: red;
 }
 
 .navbar {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
 }
+
+/* .brick-section{
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+} */
 
 .bg-img {
   background-image: url('../images/banner-bg-img.jpg');
@@ -20,12 +23,7 @@
   /* Optional for overlay effect */
 }
 
-.book-btn {
-  background-color: red;
-  color: white;
-  border: none;
-  border-radius: 5px;
-}
+
 
 /* css for our-services cards */
 .service-card {
@@ -405,14 +403,16 @@
     }
 
     .left-section {
-      background-image: linear-gradient(to right, rgba(0, 23, 50, 0.8), rgba(0, 23, 50, 0.8)), 
+      /* background-image: linear-gradient(to right, rgba(0, 23, 50, 0.8), rgba(0, 23, 50, 0.8)),  */
+      background-image: linear-gradient(to right, rgba(40, 65, 94, 0.8), rgba(40, 65, 94, 0.8)), 
                         url("../images/building-img-1.jpg");
       background-size: cover;
       background-position: center;
     }
 
     .right-section {
-      background-image: linear-gradient(to left, rgba(255, 0, 0, 0.8), rgba(255, 0, 0, 0.8)), 
+      /* background-image: linear-gradient(to left, rgba(255, 0, 0, 0.8), rgba(255, 0, 0, 0.8)),  */
+      background-image: linear-gradient(to left, rgba(255, 59, 59, 0.8), rgba(255, 59, 59, 0.8)),
                         url("../images/building-img-2.jpg");
       background-size: cover;
       background-position: center;
@@ -485,7 +485,8 @@
     width: 100%;
     border-radius: 12px;
     overflow: hidden;
-    background-image: linear-gradient(to bottom right, rgba(255, 0, 0, 0.75), rgba(139, 0, 0, 0.75));
+    background-color: red;
+    /* background-image: linear-gradient(to bottom right, rgba(255, 0, 0, 0.75), rgba(139, 0, 0, 0.75)); */
     color: white;
     padding: 0;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
@@ -566,3 +567,31 @@
     font-size: 1.25rem;
   }
 }
+
+ /* css for lets talk button */
+        .fixed-contact {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1055;
+            /* high z-index ensures it's above other content */
+        }
+
+        .dropdown-menu-form {
+            padding: 15px;
+            width: 280px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+            border-radius: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .dropdown-menu-form {
+                width: 90vw;
+                max-width: 95%;
+            }
+
+            .fixed-contact {
+                right: 10px;
+                bottom: 20px;
+            }
+        }
